@@ -3,7 +3,7 @@ import { UploadResponse, JobStatusResponse, VideoProcessingJob } from '@/types'
 
 const API_BASE_URL = process.env.NODE_ENV === 'production' 
   ? 'https://your-api-domain.com' 
-  : 'http://localhost:8000'
+  : 'http://localhost:8001'
 
 const api = axios.create({
   baseURL: API_BASE_URL,

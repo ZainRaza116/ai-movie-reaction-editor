@@ -87,12 +87,12 @@ sudo apt update && sudo apt install ffmpeg
 ```
 
 ### 5. "Port already in use"
-**Cause**: Another service using port 3000 or 8000
+**Cause**: Another service using port 3000 or 8001
 **Solution**:
 ```bash
 # Kill processes on ports
 lsof -ti:3000 | xargs kill -9
-lsof -ti:8000 | xargs kill -9
+lsof -ti:8001 | xargs kill -9
 
 # Or use different ports
 npm run dev -- -p 3001
@@ -168,7 +168,7 @@ ffmpeg -version
 
 # Check available ports
 lsof -i :3000
-lsof -i :8000
+lsof -i :8001
 ```
 
 ### Log Files

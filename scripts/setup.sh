@@ -100,7 +100,7 @@ cd ..
 echo "🎉 Setup complete!"
 echo ""
 echo "To start the application:"
-echo "1. Start the backend: cd backend && source venv/bin/activate && uvicorn main:app --reload --host 0.0.0.0 --port 8000"
+echo "1. Start the backend: cd backend && source venv/bin/activate && uvicorn main:app --reload --host 0.0.0.0 --port 8001"
 echo "2. Start the frontend: npm run dev"
 echo ""
 echo "Then open http://localhost:3000 in your browser."

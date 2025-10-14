@@ -13,8 +13,8 @@ check_port() {
 }
 
 # Check if backend is already running
-if check_port 8000; then
-    echo "⚠️  Backend already running on port 8000"
+if check_port 8001; then
+    echo "⚠️  Backend already running on port 8001"
 else
     echo "🐍 Starting minimal backend server..."
     cd backend
@@ -45,8 +45,8 @@ fi
 echo ""
 echo "🎬 AI Movie Reaction Editor (Minimal) is running!"
 echo "📱 Frontend: http://localhost:3000"
-echo "🔧 Backend API: http://localhost:8000"
-echo "📚 API Docs: http://localhost:8000/docs"
+echo "🔧 Backend API: http://localhost:8001"
+echo "📚 API Docs: http://localhost:8001/docs"
 echo ""
 echo "⚠️  Note: This is a minimal version with basic functionality."
 echo "   For full AI features, fix the Python dependencies first."

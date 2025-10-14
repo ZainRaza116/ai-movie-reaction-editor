@@ -13,13 +13,13 @@ check_port() {
 }
 
 # Check if backend is already running
-if check_port 8000; then
-    echo "⚠️  Backend already running on port 8000"
+if check_port 8001; then
+    echo "⚠️  Backend already running on port 8001"
 else
     echo "🐍 Starting backend server..."
     cd backend
     source venv/bin/activate
-    uvicorn main:app --reload --host 0.0.0.0 --port 8000 &
+    uvicorn main:app --reload --host 0.0.0.0 --port 8001 &
     BACKEND_PID=$!
     cd ..
     echo "✅ Backend started (PID: $BACKEND_PID)"
@@ -38,8 +38,8 @@ fi
 echo ""
 echo "🎬 AI Movie Reaction Editor is running!"
 echo "📱 Frontend: http://localhost:3000"
-echo "🔧 Backend API: http://localhost:8000"
-echo "📚 API Docs: http://localhost:8000/docs"
+echo "🔧 Backend API: http://localhost:8001"
+echo "📚 API Docs: http://localhost:8001/docs"
 echo ""
 echo "Press Ctrl+C to stop all services"
 
